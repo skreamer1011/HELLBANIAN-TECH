@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hellbanian tech and innovations</title>
+    <style>
+      body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+      }
+
+      h1 {
+        text-align: center;
+        color: gold;
+        font-size: 45px;
+      }
+
+      h2 {
+        color: purple;
+        margin-top: 30px;
+      }
+
+      p {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      label{
+        color: gold;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      a {
+        color: gold;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      form {
+        background-color: rgba(0, 0, 0, 0.7);
+        margin: 40px auto;
+        width: 80%;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 0 20px rgba(0,255,255,0.3);
+      }
+
+      label {
+        font-weight: bold;
+      }
+
+      input,
+      select {
+        width: 250px;
+        padding: 8px;
+        margin: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      input[type="radio"] {
+        width: auto;
+      }
+
+      input[type="submit"],
+      button {
+        background-color: gold;
+        color: black;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      input[type="submit"]:hover,
+      button:hover {
+        background-color: orange;
+      }
+
+      hr {
+        border: 1px solid white;
+      }
+
+      p{
+        color: white;
+      }
+      input, select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+input:hover,
+select:hover{
+    border-color:#007BFF;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#007BFF;
+    box-shadow:0 0 8px #007BFF;
+}
+
+input[type="submit"], button{
+    background-color:#007BFF;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover,
+button:hover{
+    background-color:#0056b3;
+    transform:scale(1.05);
+}
+
+h1{
+    transition:0.3s;
+}
+
+h1:hover{
+    color:#00BFFF;
+}
+
+form{
+    transition:0.3s;
+}
+
+form:hover{
+    box-shadow:0 0 20px rgba(0,123,255,0.5);
+}
+    </style>
+  </head>
+  <body>
+    <h1>Hellbanian Tech and Innovations</h1>
+    <p>
+      Hellbanian Tech and Innovations is a leading technology company that
+      specializes in developing games, Animations, 8k video-editing, bug bounty, web and software development. Our
+      team of experts is dedicated to creating cutting-edge products and
+      services that enhance efficiency, productivity, and overall user
+      experience.
+    </p>
+    <hr />
+    <form>
+      <h2>Employee Registration</h2>
+      <lable>First Name:</lable>
+      <input type="text" 
+      placeholder="input first name"required>
+      <lable>Last Name:</lable>
+      <input type="text" 
+      placeholder="input last name"required>
+      <lable>Age:</lable>
+      <input type="number" name="age" 
+      placeholder="input a valid age"required>
+      <br /><br />
+      <label>city:</label>
+      <select name="city">
+        <option value="new york">New York</option>
+        <option value="los angeles">Los Angeles</option>
+        <option value="chicago">Chicago</option>
+        <option value="houston">Houston</option>
+        <option value="miami">Miami</option>
+        <option value="london">london</option>
+        <option value="Nairobi">Nairobi</option>
+        <option value="Brixton">Brixton</option>
+        <option value="Huddersfield">Huddersfield</option>
+    <option value="Birmingham">Birmingham</option>
+    <option value="Manchester">Manchester</option>
+    <option value="Leeds">Leeds</option>
+    <option value="Liverpool">Liverpool</option>
+</select>
+      <br /><br />
+      <label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone"
+       placeholder="e.g. +254 7123 456989"required>
+       <br><br>
+       <label>Gender:</label><br>
+
+<input type="radio" id="male" name="gender" value="Male" required>
+<label for="male">Male</label>
+
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+
+<input type="radio" id="other" name="gender" value="Other">
+<label for="other">Other</label>
+ </select>
+      <br /><br />
+      <label>password:</label>
+      <input
+        type="password"
+        name="password"
+        autocomplete="new-password"
+        required
+        placeholder="input new password"required>
+      <br /> <br/>
+      <label>confirm password:</label>
+      <input
+        type="password"
+        name="confirm"
+        required
+        minlength="8"
+        autocomplete="new-password"
+        placeholder="confirm user password"required>
+      <br /><br />
+      <input type="submit" value="Register" />
+    </form>
+    <hr />
+    <h2>Member Login</h2>
+    <form>
+      <label>Email Address:</label>
+      <input type="email" name="login email" 
+      placeholder="brix........@gmail.com"required>
+      <br /><br />
+      <label>password:</label>
+      <input type="password" name="login password" 
+      placeholder="input user password"required>
+      <br /><br />
+      <input type="submit" value="Login" />
+    </form>
+    <p>already have an account? <a href="#login">Login here</a>.</p>
+    <hr />
+    <hr>
+    <h2>Welcome to Hellbanian Tech And Innovations</h2>
+    <p>
+      At Hellbanian Tech and Innovations, we are committed to pushing the
+      boundaries of technology and delivering solutions that make a real impact.
+      Our team is passionate about innovation and strives to create products
+      that improve the way people live and work. Join us on our journey to shape
+      the future of technology.
+    </p>
+    <button>logout</button>
+  </body>
+</html>
